@@ -1,14 +1,116 @@
 {
-  "34d7bfbe-18a7-47f8-89e2-44f23f1482dc": {
-    "EnablePickUpOnRelease": true,
-    "Evergreen_CapacityCost": 3,
+  "2599440d-374e-4905-a152-17e393ab83a3": {
+    "ID_": "2599440d-374e-4905-a152-17e393ab83a3",
+    "AdditionalKeywords": [
+      "",
+      "INVENTORY_SIZE_SMALL"
+    ],
+    "CanBeDropped": true,
+    "CarryAnimSetType": "EAST_GLASS",
+    "CheatSpawnGroup_Everything": true,
+    "CommonName": "Glass of Champagne",
+    "Description": "ui_prop_melee_champagne_glass_desc",
+    "GripAnimType": "IGT_Gadget_Vial",
+    "GripAnimTypeVR": "IGT_Melee_1H_Bust",
     "HolsterAbility": "eHolsteringAllowed",
-    "ItemHandsIdle": "IH_ONEHANDED",
-    "ItemHandsUse": "IH_ONEHANDED",
+    "HudIcon": "65193402980953121",
+    "Image": "images/unlockables/item_perspective_34d7bfbe-18a7-47f8-89e2-44f23f1482dc_0.jpg",
+    "InventoryCategoryIcon": "melee",
+    "InventoryCategoryName": "melee",
+    "IsCheckedWhenFrisked": true,
+    "ItemType": "eCC_Bottle",
+    "MugshotIsTransparent": true,
+    "Name_LOC": "ui_prop_melee_champagne_glass_name",
     "OnlineTraits": [
       "melee_nonlethal",
       "throw_nonlethal_deprecated"
     ],
-    "ThrowType": "THROW_KNOCKDOWN_LIGHT"
+    "PlaceableType": "PLACEABLE_FULL_PHYSICS",
+    "Runtime": "14401605438028876",
+    "Title": "Glass of Champagne",
+    "TokenID": "PROP_GLASS_CHAMPAGNE",
+    "ActionRewardType": "AR_None",
+    "AIPerceptibleOnRelease": false,
+    "AmmoItem": "00000000-0000-0000-0000-000000000000",
+    "AppliedModifiers": [
+      "00000000-0000-0000-0000-000000000000"
+    ],
+    "CanPistolWhip": false,
+    "CheatGroup": "eCGNone",
+    "CheatSpawnGroup_Keys": false,
+    "CheatSpawnGroup_Standard": false,
+    "CheatSpawnGroup_Tools": false,
+    "CompareItem": "00000000-0000-0000-0000-000000000000",
+    "DetectShots": false,
+    "DisplayItemCategoryOnlineTraitsIndex": 0,
+    "DualBackSupport": false,
+    "EnablePickUpOnRelease": true,
+    "EnablePickUpOnSpawn": true,
+    "EnablePickUpOnThrowRelease": true,
+    "EquipAbility": "EA_EQUIP_IN_HANDS",
+    "Evergreen_CapacityCost": 3,
+    "Evergreen_GiveWhenUnlocked": true,
+    "Evergreen_LoseOnWounded": false,
+    "Evergreen_Price": 0,
+    "Evergreen_Rarity": 0,
+    "Evergreen_UnlockChallenge": "00000000-0000-0000-0000-000000000000",
+    "Evergreen_UnlockEntitlement": "",
+    "Evergreen_UnlockMastery": 0,
+    "ForbidCloseCombat": false,
+    "HarmlessImpact": false,
+    "HitmanCanConceal": false,
+    "InteractionTimeMultiplier": 1,
+    "IsCoin": false,
+    "IsExplosive": false,
+    "IsPerceivedAsWeapon": false,
+    "ItemHandsCoverAnimLayer": "IH_NONE",
+    "ItemHandsIdle": "IH_ONEHANDED",
+    "ItemHandsUse": "IH_ONEHANDED",
+    "ItemHUDType": "EIHT_None",
+    "ItemImpactForce": 0,
+    "ItemImpactUpkick": 0,
+    "ItemSize": "ITEMSIZE_SMALL",
+    "KillItemCategoryOnlineTraitsIndex": 0,
+    "KinematicWhileCarried": false,
+    "LocaKey": "",
+    "MainAnimSetType": "EAST_UNDEFINED",
+    "MeleeDamageBehavior": "EIMDB_Undefined",
+    "ModifierSlot1": [
+      "00000000-0000-0000-0000-000000000000"
+    ],
+    "ModifierSlot2": [
+      "00000000-0000-0000-0000-000000000000"
+    ],
+    "ModifierSlot3": [
+      "00000000-0000-0000-0000-000000000000"
+    ],
+    "ModifierSlot4": [
+      "00000000-0000-0000-0000-000000000000"
+    ],
+    "ModifierSlot5": [
+      "00000000-0000-0000-0000-000000000000"
+    ],
+    "MugshotTransformation": "",
+    "NeverInvestigateDistractions": false,
+    "OverrideItemThrowRotation": false,
+    "PlacementOrientToHM": true,
+    "PlacementUseHitNormal": true,
+    "PoisonType": "POISONTYPE_NONE",
+    "RagdollImpactForce": 0,
+    "RagdollImpactForceGlobal": 0,
+    "RagdollImpactUpkick": 0,
+    "RagdollImpactUpkickGlobal": 0,
+    "Rarity": "ITEMRARITY_COMMON",
+    "RecognizableByCivilians": true,
+    "ReverseItemThrowRotationDirection": false,
+    "SpawnKinematic": false,
+    "Stackable": false,
+    "SupportItem": "00000000-0000-0000-0000-000000000000",
+    "ThrowImpactVisualRadius": 1.4,
+    "ThrownCollisionLoudness": "eLoudness_Default",
+    "ThrowType": "THROW_KNOCKDOWN_LIGHT",
+    "ThrowVelocity": 50,
+    "UseFakePutDownPhysics": false,
+    "VrCloseCombatDamage": -1
   }
 }
