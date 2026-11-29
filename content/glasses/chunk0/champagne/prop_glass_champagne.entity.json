@@ -1,10 +1,10 @@
 {
 	"tempHash": "00332A2F10543C4C",
 	"tbluHash": "0005B4CBE4466378",
-	"rootEntity": "cdb5095ac041c71e",
+	"rootEntity": "cafe20580e80a42c",
 	"entities": {
-		"0c42ef1d4c255bdb": {
-			"parent": "cdb5095ac041c71e",
+		"cafee2a43c93dfdb": {
+			"parent": "cafe20580e80a42c",
 			"name": "Left VR Hand Spatial",
 			"factory": "[modules:/zspatialentity.class].pc_entitytype",
 			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
@@ -26,39 +26,39 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "cdb5095ac041c71e",
+					"value": "cafe20580e80a42c",
 					"postInit": true
 				}
 			}
 		},
-		"39daf5451e2eee3b": {
-			"parent": "cdb5095ac041c71e",
+		"cafef4c2143cb241": {
+			"parent": "cafe20580e80a42c",
 			"name": "Keyword_ITEM_WINEGLASS_CHAMPAGNE",
 			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_wineglass_champagne.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_wineglass_champagne.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_aHolders": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["f68e3a298a7dfe3f"],
+					"value": ["cafe882229dd586f"],
 					"postInit": true
 				}
 			}
 		},
-		"588cb5d6351dead9": {
-			"parent": "cdb5095ac041c71e",
+		"cafe01190f872dce": {
+			"parent": "cafe20580e80a42c",
 			"name": "Keyword_ITEM_WINEGLASS",
 			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_wineglass.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_item_wineglass.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_aHolders": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["f68e3a298a7dfe3f"],
+					"value": ["cafe882229dd586f"],
 					"postInit": true
 				}
 			}
 		},
-		"f68e3a298a7dfe3f": {
-			"parent": "cdb5095ac041c71e",
+		"cafe882229dd586f": {
+			"parent": "cafe20580e80a42c",
 			"name": "ItemArt_Glass_Wine_Champagne_00",
 			"factory": "[assembly:/_pro/environment/templates/props/utensils/kitchen_utensils_a.template?/glass_wine_champagne_00.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/environment/templates/props/utensils/kitchen_utensils_a.template?/glass_wine_champagne_00.entitytemplate].pc_entityblueprint",
@@ -86,12 +86,12 @@
 			},
 			"events": {
 				"OnFirstShatter": {
-					"DestroyItem": ["7113dbc20b2076e5"],
+					"DestroyItem": ["cafe81a570296268"],
 					"Signal": ["cafe21fc7ab21676"]
 				}
 			},
 			"inputCopying": {
-				"BreakAll": { "ShatterComplete": ["f68e3a298a7dfe3f"] }
+				"BreakAll": { "ShatterComplete": ["cafe882229dd586f"] }
 			},
 			"exposedEntities": {
 				"PropHelper_Item_Placement": {
@@ -99,33 +99,33 @@
 					"refersTo": ["cafe4cf68a19b791"]
 				}
 			},
-			"subsets": { "AudioEmitters": ["cdb5095ac041c71e"] }
+			"subsets": { "AudioEmitters": ["cafe20580e80a42c"] }
 		},
-		"2faa0f33c0cb3622": {
-			"parent": "cdb5095ac041c71e",
+		"cafe48a63750496a": {
+			"parent": "cafe20580e80a42c",
 			"name": "keyword_ITEMRULE_LEGAL",
 			"factory": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_itemrule_legal.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/gamecore/keywords/keyworditems.template?/keyword_itemrule_legal.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_aHolders": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": ["f68e3a298a7dfe3f"]
+					"value": ["cafe882229dd586f"]
 				}
 			}
 		},
-		"0f6492d9fd615731": {
-			"parent": "cdb5095ac041c71e",
+		"cafe3c3e71531fa5": {
+			"parent": "cafe20580e80a42c",
 			"name": "SoundSetup_Item01",
 			"factory": "[assembly:/templates/itemtemplates/item_soundsetup.template?/soundsetup_item.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/templates/itemtemplates/item_soundsetup.template?/soundsetup_item.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "f68e3a298a7dfe3f"
+					"value": "cafe882229dd586f"
 				},
 				"m_rHolder": {
 					"type": "SEntityTemplateReference",
-					"value": "f68e3a298a7dfe3f"
+					"value": "cafe882229dd586f"
 				},
 				"Equipped_Foley_Keyword": {
 					"type": "ZString",
@@ -176,14 +176,14 @@
 				},
 				"m_eidParent1": {
 					"type": "SEntityTemplateReference",
-					"value": "f68e3a298a7dfe3f",
+					"value": "cafe882229dd586f",
 					"postInit": true
 				}
 			},
-			"subsets": { "AudioEmitters": ["cdb5095ac041c71e"] }
+			"subsets": { "AudioEmitters": ["cafe20580e80a42c"] }
 		},
-		"8e848c1ea39d280c": {
-			"parent": "cdb5095ac041c71e",
+		"cafe0074401dbbab": {
+			"parent": "cafe20580e80a42c",
 			"name": "Right VR Hand Spatial",
 			"factory": "[modules:/zspatialentity.class].pc_entitytype",
 			"blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
@@ -205,25 +205,25 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "cdb5095ac041c71e",
+					"value": "cafe20580e80a42c",
 					"postInit": true
 				}
 			}
 		},
-		"7113dbc20b2076e5": {
-			"parent": "cdb5095ac041c71e",
+		"cafe81a570296268": {
+			"parent": "cafe20580e80a42c",
 			"name": "CCWeaponCoreNoPhys",
 			"factory": "[assembly:/_pro/design/gamecore/itemcore.template?/ccweaponcorenophys.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/gamecore/itemcore.template?/ccweaponcorenophys.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_rGeomentity": {
 					"type": "SEntityTemplateReference",
-					"value": "f68e3a298a7dfe3f"
+					"value": "cafe882229dd586f"
 				},
 				"m_PosPlacementAttach": {
 					"type": "SEntityTemplateReference",
 					"value": {
-						"ref": "f68e3a298a7dfe3f",
+						"ref": "cafe882229dd586f",
 						"externalScene": null,
 						"exposedEntity": "PropHelper_Item_Placement"
 					}
@@ -264,7 +264,7 @@
 				"m_PlacementVolume": {
 					"type": "SEntityTemplateReference",
 					"value": {
-						"ref": "f68e3a298a7dfe3f",
+						"ref": "cafe882229dd586f",
 						"externalScene": null,
 						"exposedEntity": "PropHelper_Item_Placement"
 					}
@@ -313,9 +313,9 @@
 					"Forget": ["cafefe645b4b95ce"]
 				}
 			},
-			"subsets": { "Replicable": ["cdb5095ac041c71e"] }
+			"subsets": { "Replicable": ["cafe20580e80a42c"] }
 		},
-		"cdb5095ac041c71e": {
+		"cafe20580e80a42c": {
 			"parent": null,
 			"name": "Prop_Glass_Champagne_Runtime",
 			"factory": "[modules:/zentity.class].pc_entitytype",
@@ -337,32 +337,32 @@
 				"m_eGeomGlowType": [
 					{
 						"originalProperty": "m_eGeomGlowType",
-						"originalEntity": "7113dbc20b2076e5"
+						"originalEntity": "cafe81a570296268"
 					}
 				],
 				"m_eidParent": [
 					{
 						"originalProperty": "m_eidParent",
-						"originalEntity": "f68e3a298a7dfe3f"
+						"originalEntity": "cafe882229dd586f"
 					}
 				],
 				"m_mTransform": [
 					{
 						"originalProperty": "m_mTransform",
-						"originalEntity": "f68e3a298a7dfe3f"
+						"originalEntity": "cafe882229dd586f"
 					}
 				]
 			},
 			"exposedInterfaces": {
-				"IItemBase": "7113dbc20b2076e5",
-				"IItem": "7113dbc20b2076e5",
-				"ZHM5Item": "7113dbc20b2076e5",
-				"IDynamicPhysics": "f68e3a298a7dfe3f",
-				"IPhysicsAccessor": "f68e3a298a7dfe3f",
-				"ZGeomEntity": "f68e3a298a7dfe3f",
-				"ZSpatialEntity": "f68e3a298a7dfe3f",
-				"IItemWeapon": "7113dbc20b2076e5",
-				"ZHM5ItemCCWeapon": "7113dbc20b2076e5"
+				"IItemBase": "cafe81a570296268",
+				"IItem": "cafe81a570296268",
+				"ZHM5Item": "cafe81a570296268",
+				"IDynamicPhysics": "cafe882229dd586f",
+				"IPhysicsAccessor": "cafe882229dd586f",
+				"ZGeomEntity": "cafe882229dd586f",
+				"ZSpatialEntity": "cafe882229dd586f",
+				"IItemWeapon": "cafe81a570296268",
+				"ZHM5ItemCCWeapon": "cafe81a570296268"
 			}
 		},
 		"cafe46eeee1ec7fd": {
@@ -455,7 +455,7 @@
 				},
 				"m_rItem": {
 					"type": "SEntityTemplateReference",
-					"value": "7113dbc20b2076e5",
+					"value": "cafe81a570296268",
 					"postInit": true
 				},
 				"m_rGeomEntity": {
@@ -567,7 +567,7 @@
 			"subsets": { "AudioEmitters": [] }
 		},
 		"cafe804726621396": {
-			"parent": "cdb5095ac041c71e",
+			"parent": "cafe20580e80a42c",
 			"name": "Water",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint",
@@ -615,14 +615,14 @@
 			"exposedInterfaces": { "ZSpatialEntity": "cafe2ed171eb2e8e" }
 		},
 		"cafe21fc7ab21676": {
-			"parent": "cdb5095ac041c71e",
+			"parent": "cafe20580e80a42c",
 			"name": "VoidSignalOnce_Simple",
 			"factory": "[assembly:/_pro/design/logic/signalpipes.template?/voidsignalonce_simple.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic/signalpipes.template?/voidsignalonce_simple.entitytemplate].pc_entityblueprint",
 			"events": { "Out": { "Get": ["cafed48dc0161836"] } }
 		},
 		"cafed48dc0161836": {
-			"parent": "cdb5095ac041c71e",
+			"parent": "cafe20580e80a42c",
 			"name": "GetGroundPosition",
 			"factory": "[modules:/zgetgroundpositionentity.class].pc_entitytype",
 			"blueprint": "[modules:/zgetgroundpositionentity.class].pc_entityblueprint",
@@ -634,14 +634,14 @@
 				"920014207": { "type": "float32", "value": -3 },
 				"m_rSpatial": {
 					"type": "SEntityTemplateReference",
-					"value": "f68e3a298a7dfe3f",
+					"value": "cafe882229dd586f",
 					"postInit": true
 				}
 			},
 			"events": { "Position": { "Value": ["cafe47752047764c"] } }
 		},
 		"cafe47752047764c": {
-			"parent": "cdb5095ac041c71e",
+			"parent": "cafe20580e80a42c",
 			"name": "Vector3_Debuffer",
 			"factory": "[assembly:/_pro/design/logic.template?/vector3_debuffer.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/logic.template?/vector3_debuffer.entitytemplate].pc_entityblueprint",
@@ -651,7 +651,7 @@
 			}
 		},
 		"cafe77c2ca401155": {
-			"parent": "cdb5095ac041c71e",
+			"parent": "cafe20580e80a42c",
 			"name": "SetPosition",
 			"factory": "[modules:/zsetpositionentity.class].pc_entitytype",
 			"blueprint": "[modules:/zsetpositionentity.class].pc_entityblueprint",
@@ -664,13 +664,13 @@
 			}
 		},
 		"cafe966eb480ea39": {
-			"parent": "cdb5095ac041c71e",
+			"parent": "cafe20580e80a42c",
 			"name": "ItemHelpers_GripPose_1H_Can_Soda",
 			"factory": "[assembly:/_pro/design/gamecore/itemhelpers_grippose.template?/itemhelpers_grippose_1h_can_soda.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/gamecore/itemhelpers_grippose.template?/itemhelpers_grippose_1h_can_soda.entitytemplate].pc_entityblueprint"
 		},
 		"cafe259ab8d54f9a": {
-			"parent": "cdb5095ac041c71e",
+			"parent": "cafe20580e80a42c",
 			"name": "ChildNetwork",
 			"factory": "[modules:/zchildnetworkentity.class].pc_entitytype",
 			"blueprint": "[modules:/zchildnetworkentity.class].pc_entityblueprint",
@@ -685,20 +685,20 @@
 			}
 		},
 		"cafe29a1176bc095": {
-			"parent": "cdb5095ac041c71e",
+			"parent": "cafe20580e80a42c",
 			"name": "PropHelper_Melee_Destructible",
 			"factory": "[assembly:/_pro/design/items/prop_melee_runtimes.template?/prophelper_melee_destructible.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/items/prop_melee_runtimes.template?/prophelper_melee_destructible.entitytemplate].pc_entityblueprint",
 			"properties": {
 				"m_pShatterSystem": {
 					"type": "SEntityTemplateReference",
-					"value": "f68e3a298a7dfe3f",
+					"value": "cafe882229dd586f",
 					"postInit": true
 				}
 			}
 		},
 		"cafe4cf68a19b791": {
-			"parent": "f68e3a298a7dfe3f",
+			"parent": "cafe882229dd586f",
 			"name": "PropHelper_Item_Placement",
 			"factory": "[assembly:/_pro/design/gamecore/prophelpers.template?/prophelper_item_placement.entitytemplate].pc_entitytype",
 			"blueprint": "[assembly:/_pro/design/gamecore/prophelpers.template?/prophelper_item_placement.entitytemplate].pc_entityblueprint",
@@ -712,7 +712,7 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "f68e3a298a7dfe3f",
+					"value": "cafe882229dd586f",
 					"postInit": true
 				}
 			}
@@ -904,7 +904,7 @@
 			"properties": {
 				"m_rItem": {
 					"type": "SEntityTemplateReference",
-					"value": "7113dbc20b2076e5",
+					"value": "cafe81a570296268",
 					"postInit": true
 				}
 			}
@@ -1972,7 +1972,7 @@
 				},
 				"m_eidParent": {
 					"type": "SEntityTemplateReference",
-					"value": "f68e3a298a7dfe3f",
+					"value": "cafe882229dd586f",
 					"postInit": true
 				}
 			}
@@ -2125,7 +2125,7 @@
 				},
 				"m_Object": {
 					"type": "SEntityTemplateReference",
-					"value": "cdb5095ac041c71e",
+					"value": "cafe20580e80a42c",
 					"postInit": true
 				},
 				"m_rPromptTextResource": {
@@ -2338,7 +2338,7 @@
 			}
 		},
 		"cafe48771998a458": {
-			"parent": "cdb5095ac041c71e",
+			"parent": "cafe20580e80a42c",
 			"name": "Drunk47_DrinkHelper",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"

@@ -726,103 +726,39 @@
       "comment": "Blackout soldier dance 01 animation network (chunk21)"
     },
     {
-      "runtimeID": "00815351FDADDC2A",
-      "toChunk": 0,
-      "comment": "Blackout soldier dance 01 start animation (chunk21)"
-    },
-    {
-      "runtimeID": "00419651DD08D53F",
-      "toChunk": 0,
-      "comment": "Blackout soldier dance 01 loop animation (chunk21)"
-    },
-    {
-      "runtimeID": "009AE46E76E64F2D",
-      "toChunk": 0,
-      "comment": "Blackout soldier dance 01 stop animation (chunk21)"
-    },
-    {
       "runtimeID": "00C72AA0E2003B89",
       "toChunk": 0,
       "comment": "Blackout soldier dance 02 animation network (chunk25)"
     },
     {
-      "runtimeID": "00EB76CE9FC1C5E9",
-      "toChunk": 0,
-      "comment": "Blackout soldier dance 02 start animation (chunk25)"
-    },
-    {
-      "runtimeID": "0053620934BEA92C",
-      "toChunk": 0,
-      "comment": "Blackout soldier dance 02 loop animation (chunk25)"
-    },
-    {
-      "runtimeID": "0074C15BA65E1FEC",
-      "toChunk": 0,
-      "comment": "Blackout soldier dance 02 stop animation (chunk25)"
-    },
-    {
-      "runtimeID": "006320BC647316F4",
-      "toChunk": 0,
-      "comment": "Berlin rave dance 01 loop animation (chunk4)"
-    },
-    {
-      "runtimeID": "00F7CA0BB505B95A",
-      "toChunk": 0,
-      "comment": "Berlin rave dance 01 exit animation (chunk4)"
-    },
-    {
-      "runtimeID": "0041C67BC5B12A01",
+      "runtimeID": "00A875D1CEF3CD47",
       "portFromChunk1": true,
       "toChunk": 0,
-      "comment": "Chongqing Lambic dance loop 01 animation (chunk1)"
+      "comment": "Vanilla Rave01 dance network and dependencies (chunk1patch4)"
     },
     {
-      "runtimeID": "005AE99A87B15C44",
+      "runtimeID": "00CC1F370E12AFDB",
       "portFromChunk1": true,
       "toChunk": 0,
-      "comment": "Chongqing Lambic dance loop 02 animation (chunk1)"
+      "comment": "Vanilla Lambic dance network and dependencies (chunk1patch4)"
     },
     {
-      "runtimeID": "0037F7CA2645A441",
+      "runtimeID": "00A4A2FC6562EF1B",
       "portFromChunk1": true,
       "toChunk": 0,
-      "comment": "Chongqing Lambic dance loop 03 animation (chunk1)"
+      "comment": "Vanilla RaveHandPushDown dance network and dependencies (chunk1patch4)"
     },
     {
-      "runtimeID": "00CA2DE301D82075",
+      "runtimeID": "00C31455D4C6C8D0",
       "portFromChunk1": true,
       "toChunk": 0,
-      "comment": "Chongqing Lambic dance exit animation (chunk1)"
+      "comment": "Vanilla RavePump dance network and dependencies (chunk1patch4)"
     },
     {
-      "runtimeID": "00AE617AA79F0689",
+      "runtimeID": "0086E0EA5DD80353",
+      "portFromChunk1": true,
       "toChunk": 0,
-      "comment": "Berlin rave HandPushDown dance loop animation (chunk4)"
-    },
-    {
-      "runtimeID": "00F9BF5DCD2C39EF",
-      "toChunk": 0,
-      "comment": "Berlin rave HandPushDown dance exit animation (chunk4)"
-    },
-    {
-      "runtimeID": "00AD38C85FB573F9",
-      "toChunk": 0,
-      "comment": "Berlin rave Pump dance loop animation (chunk4)"
-    },
-    {
-      "runtimeID": "00EEA78F298E196D",
-      "toChunk": 0,
-      "comment": "Berlin rave Pump dance exit animation (chunk4)"
-    },
-    {
-      "runtimeID": "00EA80DD21F690ED",
-      "toChunk": 0,
-      "comment": "Berlin rave SideToSide dance loop animation (chunk4)"
-    },
-    {
-      "runtimeID": "001CEE6E5D18B1B9",
-      "toChunk": 0,
-      "comment": "Berlin rave SideToSide dance exit animation (chunk4)"
+      "comment": "Vanilla RaveSideToSide dance network and dependencies (chunk1patch4)"
     },
     {
       "runtimeID": "00A784F5340A6049",
@@ -853,6 +789,16 @@
       "runtimeID": "00C56941239F6EA0",
       "toChunk": 0,
       "comment": "FaceFX for dr23164_backpacker47sicariowalkchatter2_47_003 (chunk18)"
+    },
+    {
+      "runtimeID": "00711245D8244AE7",
+      "toChunk": 0,
+      "comment": "The Host native ZoomerGestures A network (Scuba/Dab, chunk20patch4)"
+    },
+    {
+      "runtimeID": "007897CED9FC2976",
+      "toChunk": 0,
+      "comment": "The Host native ZoomerGestures B network (6-7 entity-only proof, chunk20patch4)"
     }
   ],
   "localisation": {
