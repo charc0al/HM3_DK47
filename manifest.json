@@ -2,8 +2,8 @@
   "$schema": "https://raw.githubusercontent.com/atampy25/simple-mod-framework/main/Mod%20Manager/src/lib/manifest-schema.json",
   "version": "1.2.3",
   "id": "Charc0al.Drunk47",
-  "name": "Drunk 47",
-  "description": "Allow 47 to loosen up a bit.",
+  "name": "Alcohol",
+  "description": "Makes all alcohol items drinkable. They heal, but have other effects as well.",
   "authors": [
     "Charc0al"
   ],
